@@ -22,7 +22,7 @@
 13. **[Fixtures Examples](fixtures-examples)** - Test Data & Fixtures
 
 ## 📖 Examples Collection
-14. **[Examples Directory](examples)** - Complete Examples Collection
+14. **[Examples Directory](examples/README)** - Complete Examples Collection
 15. **[E-commerce Workflow](examples/complete-ecommerce-workflow)** - Complete Order Processing
 16. **[User Registration](examples/user-registration-example)** - User Registration Flow
 17. **[Groups & Nested Flows](examples/groups-and-nested-flows)** - Advanced Flow Organization
@@ -31,15 +31,15 @@
 ## 📑 Technical Resources
 
 ### YAML Examples
-- **[User Registration Flow](examples/flows/user-registration.yaml)**
-- **[Order Processing](examples/flows/order-processing.yaml)**
-- **[Content Moderation](examples/flows/content-moderation.yaml)**
-- **[Newsletter Campaign](examples/flows/newsletter-campaign.yaml)**
+- **[User Registration Flow](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/user-registration.yaml)**
+- **[Order Processing](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/order-processing.yaml)**
+- **[Content Moderation](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/content-moderation.yaml)**
+- **[Newsletter Campaign](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/newsletter-campaign.yaml)**
 
 ### PHP Examples
-- **[Registration Steps](examples/steps/user-registration/)**
-- **[Business Conditions](examples/conditions/user-registration/)**
-- **[Step Groups](examples/groups/)**
+- **[Registration Steps](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/steps/user-registration/)**
+- **[Business Conditions](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/conditions/user-registration/)**
+- **[Step Groups](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/groups/)**
 
 ## 📑 Complete Reference
 19. **[README](README)** - Complete Documentation

@@ -21,7 +21,8 @@
 - [Fixtures](fixtures-examples)
 
 ## 📖 Examples
-- [Examples Directory](examples)
+- [Examples Directory](examples/README)
+- [Examples Index](examples/Examples-Index)
 - [E-commerce](examples/complete-ecommerce-workflow)
 - [Registration](examples/user-registration-example)
 - [Groups & Flows](examples/groups-and-nested-flows)

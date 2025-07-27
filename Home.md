@@ -23,12 +23,14 @@ Welcome to the comprehensive documentation for **Laravel Flowpipe** - a modern, 
 - **[Fixtures Examples](fixtures-examples.md)** - Test data and fixtures
 
 ### 📖 Practical Examples
-- **[Examples Directory](examples/)** - Complete collection of examples
-  - [E-commerce Workflow](examples/complete-ecommerce-workflow.md)
-  - [User Registration](examples/user-registration-example.md)
-  - [Groups and Nested Flows](examples/groups-and-nested-flows.md)
-  - [Advanced Error Handling](examples/error-handling-comprehensive.php)
-  - [Advanced Validation](examples/validation-command-example.md)
+- **[Examples Directory](examples/README)** - Complete collection of examples
+- **[Examples Index](examples/Examples-Index)** - Quick access to all examples
+  - [E-commerce Workflow](examples/complete-ecommerce-workflow)
+  - [User Registration](examples/user-registration-example)
+  - [Groups and Nested Flows](examples/groups-and-nested-flows)
+  - [E-commerce Order Processing](examples/ecommerce-order-processing)
+  - [Validation Examples](examples/validation-examples)
+  - [Validation Command Example](examples/validation-command-example)
 
 ## 🔧 Technical Resources
 
@@ -39,18 +41,18 @@ Welcome to the comprehensive documentation for **Laravel Flowpipe** - a modern, 
 - [Newsletter Campaign](examples/flows/newsletter-campaign.yaml)
 
 ### PHP Example Classes
-- [Registration Steps](examples/steps/user-registration/)
-- [Business Conditions](examples/conditions/user-registration/)
-- [Step Groups](examples/groups/)
+- Registration Steps: [GitHub Repository](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/steps/user-registration)
+- Business Conditions: [GitHub Repository](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/conditions/user-registration)
+- Step Groups: [GitHub Repository](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/groups)
 
 ## 🎯 Popular Use Cases
 
 | Use Case | Description | Link |
 |----------|-------------|------|
-| **E-commerce** | Complete order processing workflow | [View example](examples/complete-ecommerce-workflow.md) |
-| **Registration** | User registration flow with validation | [View example](examples/user-registration-example.md) |
-| **Validation** | Complex data validation | [View example](examples/validation-examples.md) |
-| **Notifications** | Multi-channel notification system | [View groups](examples/groups/notifications.yaml) |
+| **E-commerce** | Complete order processing workflow | [View example](examples/complete-ecommerce-workflow) |
+| **Registration** | User registration flow with validation | [View example](examples/user-registration-example) |
+| **Validation** | Complex data validation | [View example](examples/validation-examples) |
+| **Notifications** | Multi-channel notification system | [View YAML](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/groups/notifications.yaml) |
 
 ## 📞 Support & Contribution
 
