@@ -22,11 +22,14 @@
 13. **[Fixtures Examples](fixtures-examples)** - Test Data & Fixtures
 
 ## 📖 Examples Collection
-14. **[Examples Directory](examples/README)** - Complete Examples Collection
-15. **[E-commerce Workflow](examples/complete-ecommerce-workflow)** - Complete Order Processing
-16. **[User Registration](examples/user-registration-example)** - User Registration Flow
-17. **[Groups & Nested Flows](examples/groups-and-nested-flows)** - Advanced Flow Organization
-18. **[Validation Examples](examples/validation-examples)** - Data Validation Patterns
+14. **[Examples README](examples/README)** - Complete Examples Collection
+15. **[Examples Index](examples/Examples-Index)** - Quick Access Guide
+16. **[Complete E-commerce Workflow](examples/complete-ecommerce-workflow)** - Complete Order Processing
+17. **[User Registration](examples/user-registration-example)** - User Registration Flow
+18. **[E-commerce Order Processing](examples/ecommerce-order-processing)** - Order Processing with Groups
+19. **[Groups & Nested Flows](examples/groups-and-nested-flows)** - Advanced Flow Organization
+20. **[Validation Examples](examples/validation-examples)** - Data Validation Patterns
+21. **[Validation Commands](examples/validation-command-example)** - CLI Validation Examples
 
 ## 📑 Technical Resources
 
@@ -42,8 +45,8 @@
 - **[Step Groups](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/groups/)**
 
 ## 📑 Complete Reference
-19. **[README](README)** - Complete Documentation
+22. **[README](README)** - Complete Documentation
 
 ---
 
-> 💡 **Quick Start Path**: [Home](Home) → [Configuration](configuration) → [Usage Examples](usage-examples) → [Examples](examples)
+> 💡 **Quick Start Path**: [Home](Home) → [Configuration](configuration) → [Usage Examples](usage-examples) → [Examples](examples/README)

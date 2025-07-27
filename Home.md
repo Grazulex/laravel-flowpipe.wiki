@@ -23,12 +23,12 @@ Welcome to the comprehensive documentation for **Laravel Flowpipe** - a modern, 
 - **[Fixtures Examples](fixtures-examples.md)** - Test data and fixtures
 
 ### 📖 Practical Examples
-- **[Examples Directory](examples/README)** - Complete collection of examples
+- **[Examples README](examples/README)** - Complete collection of examples
 - **[Examples Index](examples/Examples-Index)** - Quick access to all examples
-  - [E-commerce Workflow](examples/complete-ecommerce-workflow)
+  - [Complete E-commerce Workflow](examples/complete-ecommerce-workflow)
   - [User Registration](examples/user-registration-example)
-  - [Groups and Nested Flows](examples/groups-and-nested-flows)
   - [E-commerce Order Processing](examples/ecommerce-order-processing)
+  - [Groups and Nested Flows](examples/groups-and-nested-flows)
   - [Validation Examples](examples/validation-examples)
   - [Validation Command Example](examples/validation-command-example)
 
