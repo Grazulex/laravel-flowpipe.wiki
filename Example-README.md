@@ -1,6 +1,6 @@
 # 📖 Examples
 
-**[← Back to Home](../Home)** | **[Advanced Features](../advanced-features)** | **[Testing](../testing)**
+**[← Back to Home](Home)** | **[Advanced Features](advanced-features)** | **[Testing](testing)**
 
 This directory contains practical examples of using Laravel Flowpipe in real-world scenarios, with special focus on **Error Handling Strategies**, **Step Groups**, **Nested Flows**, and the new **Enhanced Mermaid Export with Color Coding** features.
 

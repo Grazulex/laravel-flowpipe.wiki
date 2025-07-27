@@ -1,4 +1,6 @@
-# Exemple complet : Workflow de commande e-commerce
+# 🛒 Complete E-commerce Workflow Example
+
+**[← Examples Index](Example-Index)** | **[Home](Home)** | **[User Registration →](Example-User-Registration)**
 
 Cet exemple montre comment utiliser Laravel Flowpipe pour créer un workflow complet de traitement de commande e-commerce avec des groupes d'étapes et des flux imbriqués.
 

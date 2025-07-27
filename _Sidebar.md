@@ -21,14 +21,14 @@
 - [Fixtures](fixtures-examples)
 
 ## 📖 Examples
-- [Examples README](examples/README)
-- [Examples Index](examples/Examples-Index)
-- [Complete E-commerce](examples/complete-ecommerce-workflow)
-- [User Registration](examples/user-registration-example)
-- [E-commerce Processing](examples/ecommerce-order-processing)
-- [Groups & Nested Flows](examples/groups-and-nested-flows)
-- [Validation Examples](examples/validation-examples)
-- [Validation Commands](examples/validation-command-example)
+- [Examples README](Example-README)
+- [Examples Index](Example-Index)
+- [Complete E-commerce](Example-Complete-Ecommerce-Workflow)
+- [User Registration](Example-User-Registration)
+- [E-commerce Processing](Example-Ecommerce-Order-Processing)
+- [Groups & Nested Flows](Example-Groups-And-Nested-Flows)
+- [Validation Examples](Example-Validation-Examples)
+- [Validation Commands](Example-Validation-Command)
 
 ## 📑 Reference
 - [Complete Documentation](README)

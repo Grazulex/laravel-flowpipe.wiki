@@ -5,40 +5,40 @@ Welcome to the comprehensive documentation for **Laravel Flowpipe** - a modern, 
 ## 📋 Main Navigation
 
 ### 🏁 Quick Start
-- **[Installation & Configuration](configuration.md)** - Set up Laravel Flowpipe in your project
-- **[Usage Examples](usage-examples.md)** - Discover how to use Laravel Flowpipe with concrete examples
-- **[Artisan Commands](commands.md)** - Master the available CLI commands
+- **[Installation & Configuration](configuration)** - Set up Laravel Flowpipe in your project
+- **[Usage Examples](usage-examples)** - Discover how to use Laravel Flowpipe with concrete examples
+- **[Artisan Commands](commands)** - Master the available CLI commands
 
 ### 📚 Core Documentation
-- **[Advanced Features](advanced-features.md)** - Advanced features and patterns
-- **[Step Groups](step-groups.md)** - Organization and reuse of steps
-- **[Namespace Resolution](namespace-resolution.md)** - Namespace management
-- **[Validation](validation.md)** - Data validation in flows
-- **[Error Handling](error-handling.md)** - Error handling strategies
-- **[Error Handling Usage](error-handling-usage.md)** - Practical error handling examples
-- **[Queues](queues.md)** - Integration with Laravel queue system
+- **[Advanced Features](advanced-features)** - Advanced features and patterns
+- **[Step Groups](step-groups)** - Organization and reuse of steps
+- **[Namespace Resolution](namespace-resolution)** - Namespace management
+- **[Validation](validation)** - Data validation in flows
+- **[Error Handling](error-handling)** - Error handling strategies
+- **[Error Handling Usage](error-handling-usage)** - Practical error handling examples
+- **[Queues](queues)** - Integration with Laravel queue system
 
 ### 🧪 Testing & Quality
-- **[Testing](testing.md)** - Testing strategies and examples
-- **[Fixtures Examples](fixtures-examples.md)** - Test data and fixtures
+- **[Testing](testing)** - Testing strategies and examples
+- **[Fixtures Examples](fixtures-examples)** - Test data and fixtures
 
 ### 📖 Practical Examples
-- **[Examples README](examples/README)** - Complete collection of examples
-- **[Examples Index](examples/Examples-Index)** - Quick access to all examples
-  - [Complete E-commerce Workflow](examples/complete-ecommerce-workflow)
-  - [User Registration](examples/user-registration-example)
-  - [E-commerce Order Processing](examples/ecommerce-order-processing)
-  - [Groups and Nested Flows](examples/groups-and-nested-flows)
-  - [Validation Examples](examples/validation-examples)
-  - [Validation Command Example](examples/validation-command-example)
+- **[Examples README](Example-README)** - Complete collection of examples
+- **[Examples Index](Example-Index)** - Quick access to all examples
+  - [Complete E-commerce Workflow](Example-Complete-Ecommerce-Workflow)
+  - [User Registration](Example-User-Registration)
+  - [E-commerce Order Processing](Example-Ecommerce-Order-Processing)
+  - [Groups and Nested Flows](Example-Groups-And-Nested-Flows)
+  - [Validation Examples](Example-Validation-Examples)
+  - [Validation Command Example](Example-Validation-Command)
 
 ## 🔧 Technical Resources
 
 ### YAML Example Files
-- [User Registration Flow](examples/flows/user-registration.yaml)
-- [Order Processing](examples/flows/order-processing.yaml)
-- [Content Moderation](examples/flows/content-moderation.yaml)
-- [Newsletter Campaign](examples/flows/newsletter-campaign.yaml)
+- [User Registration Flow](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/user-registration.yaml)
+- [Order Processing](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/order-processing.yaml)
+- [Content Moderation](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/content-moderation.yaml)
+- [Newsletter Campaign](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/newsletter-campaign.yaml)
 
 ### PHP Example Classes
 - Registration Steps: [GitHub Repository](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/steps/user-registration)
@@ -49,17 +49,17 @@ Welcome to the comprehensive documentation for **Laravel Flowpipe** - a modern, 
 
 | Use Case | Description | Link |
 |----------|-------------|------|
-| **E-commerce** | Complete order processing workflow | [View example](examples/complete-ecommerce-workflow) |
-| **Registration** | User registration flow with validation | [View example](examples/user-registration-example) |
-| **Validation** | Complex data validation | [View example](examples/validation-examples) |
+| **E-commerce** | Complete order processing workflow | [View example](Example-Complete-Ecommerce-Workflow) |
+| **Registration** | User registration flow with validation | [View example](Example-User-Registration) |
+| **Validation** | Complex data validation | [View example](Example-Validation-Examples) |
 | **Notifications** | Multi-channel notification system | [View YAML](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/groups/notifications.yaml) |
 
 ## 📞 Support & Contribution
 
-- **Complete Documentation**: [README.md](README.md)
+- **Complete Documentation**: [README](README)
 - **Issues & Bugs**: Report issues on GitHub
 - **Contributions**: PRs are welcome!
 
 ---
 
-> 💡 **Tip**: Start with [usage examples](usage-examples.md) for a quick start, then explore the [advanced documentation](advanced-features.md) to deepen your knowledge.
+> 💡 **Tip**: Start with [usage examples](usage-examples) for a quick start, then explore the [advanced documentation](advanced-features) to deepen your knowledge.

@@ -459,7 +459,7 @@ Laravel Flowpipe is optimized for performance:
 
 ## Examples
 
-See the [examples](../examples/README.md) directory for comprehensive examples and use cases.
+See the [examples](Example-README) directory for comprehensive examples and use cases.
 
 ## API Reference
 
@@ -504,4 +504,4 @@ See the [examples](../examples/README.md) directory for comprehensive examples a
 
 ---
 
-For more examples and advanced usage patterns, see the [examples](../examples/README.md) directory.
+For more examples and advanced usage patterns, see the [examples](Example-README) directory.

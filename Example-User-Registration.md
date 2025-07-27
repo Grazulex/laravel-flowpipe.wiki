@@ -1,4 +1,6 @@
-# User Registration Flow Example
+# 👤 User Registration Flow Example
+
+**[← E-commerce Workflow](Example-Complete-Ecommerce-Workflow)** | **[Examples Index](Example-Index)** | **[Groups & Flows →](Example-Groups-And-Nested-Flows)**
 
 This example demonstrates a complete user registration flow with validation, email verification, and profile setup.
 

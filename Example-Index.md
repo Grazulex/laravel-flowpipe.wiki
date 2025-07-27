@@ -1,16 +1,16 @@
 # 📖 Examples Index
 
-**[← Back to Home](../Home)** | **[Advanced Features](../advanced-features)** | **[Complete README](README)**
+**[← Back to Home](Home)** | **[Advanced Features](advanced-features)** | **[Complete README](Example-README)**
 
 ## 📋 Available Examples
 
 ### 📝 Documentation Examples
-- **[Complete E-commerce Workflow](complete-ecommerce-workflow)** - Complete order processing example
-- **[User Registration Example](user-registration-example)** - User registration flow with validation
-- **[Groups and Nested Flows](groups-and-nested-flows)** - Advanced flow organization guide
-- **[E-commerce Order Processing](ecommerce-order-processing)** - Order processing with groups
-- **[Validation Examples](validation-examples)** - Data validation patterns
-- **[Validation Command Example](validation-command-example)** - CLI validation examples
+- **[Complete E-commerce Workflow](Example-Complete-Ecommerce-Workflow)** - Complete order processing example
+- **[User Registration Example](Example-User-Registration)** - User registration flow with validation
+- **[Groups and Nested Flows](Example-Groups-And-Nested-Flows)** - Advanced flow organization guide
+- **[E-commerce Order Processing](Example-Ecommerce-Order-Processing)** - Order processing with groups
+- **[Validation Examples](Example-Validation-Examples)** - Data validation patterns
+- **[Validation Command Example](Example-Validation-Command)** - CLI validation examples
 
 ### 🔧 PHP Implementation Files
 > These files contain actual PHP code implementations and are best viewed on GitHub:
@@ -74,10 +74,10 @@
 
 ## 🚀 Quick Start
 
-1. **Start with documentation**: Read [User Registration Example](user-registration-example)
+1. **Start with documentation**: Read [User Registration Example](Example-User-Registration)
 2. **Explore YAML**: Check [User Registration Flow](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/user-registration.yaml)
 3. **Review implementation**: Look at [User Registration Steps](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/steps/user-registration/)
-4. **Advanced patterns**: Study [Groups and Nested Flows](groups-and-nested-flows)
+4. **Advanced patterns**: Study [Groups and Nested Flows](Example-Groups-And-Nested-Flows)
 
 ## 💡 Understanding the Structure
 
@@ -88,4 +88,4 @@
 
 ---
 
-> 📖 For complete documentation, see the [Examples README](README)
+> 📖 For complete documentation, see the [Examples README](Example-README)
