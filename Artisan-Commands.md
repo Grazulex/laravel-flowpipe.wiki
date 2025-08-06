@@ -1,6 +1,6 @@
 # 🔧 Artisan Commands
 
-**[← Queue Integration](Queue-Integration)** | **[Home](Home)** | **[Testing Workflows →](Testing-Workflows)**
+**[← Queue Integration](Queue-Integration)** | **[Home](Home)** | **[Configuration →](Configuration)**
 
 Laravel Flowpipe provides powerful Artisan commands for managing, debugging, and executing workflows from the command line.
 
@@ -465,7 +465,7 @@ protected function schedule(Schedule $schedule)
 
 ## 🎯 What's Next?
 
-- **[Testing Workflows](Testing-Workflows)** - Comprehensive testing strategies
-- **[Tracing & Debugging](Tracing-Debugging)** - Advanced debugging techniques
 - **[Configuration](Configuration)** - Detailed configuration options
-- **[Real-World Examples](Example-User-Registration)** - See commands in practice
+- **[Error Handling](Error-Handling)** - Advanced error handling strategies
+- **[Queue Integration](Queue-Integration)** - Asynchronous workflow processing
+- **[Example User Registration](Example-User-Registration)** - See commands in practice

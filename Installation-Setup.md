@@ -158,5 +158,5 @@ You should see the Laravel Flowpipe commands available.
 - Check file permissions
 
 **Need Help?**
-- [Troubleshooting Guide](Troubleshooting)
+- [Configuration Reference](Configuration)
 - [GitHub Issues](https://github.com/Grazulex/laravel-flowpipe/issues)
