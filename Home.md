@@ -1,65 +1,120 @@
-# 🚀 Laravel Flowpipe Wiki
+# 🚀 Laravel Flowpipe
 
-Welcome to the comprehensive documentation for **Laravel Flowpipe** - a modern, composable, and traceable flow pipeline system for Laravel applications.
+**A modern, YAML-driven workflow engine for Laravel applications**
 
-## 📋 Main Navigation
+Laravel Flowpipe transforms complex business processes into simple, readable YAML files. Define your workflows declaratively and let Laravel Flowpipe handle the execution, error handling, and tracing.
 
-### 🏁 Quick Start
-- **[Installation & Configuration](configuration)** - Set up Laravel Flowpipe in your project
-- **[Usage Examples](usage-examples)** - Discover how to use Laravel Flowpipe with concrete examples
-- **[Artisan Commands](commands)** - Master the available CLI commands
+## 🌟 Why Laravel Flowpipe?
 
-### 📚 Core Documentation
-- **[Advanced Features](advanced-features)** - Advanced features and patterns
-- **[Step Groups](step-groups)** - Organization and reuse of steps
-- **[Namespace Resolution](namespace-resolution)** - Namespace management
-- **[Validation](validation)** - Data validation in flows
-- **[Error Handling](error-handling)** - Error handling strategies
-- **[Error Handling Usage](error-handling-usage)** - Practical error handling examples
-- **[Queues](queues)** - Integration with Laravel queue system
+- **📄 YAML-First**: Define workflows in simple, readable YAML files
+- **🔄 Composable**: Reuse steps and groups across different flows
+- **🎯 Type-Safe**: Full PHP class integration with Laravel's IoC container
+- **🚨 Error Handling**: Built-in retry, fallback, and compensation strategies
+- **📊 Traceable**: Complete execution tracking and debugging
+- **⚡ Queue Support**: Seamless Laravel queue integration
 
-### 🧪 Testing & Quality
-- **[Testing](testing)** - Testing strategies and examples
-- **[Fixtures Examples](fixtures-examples)** - Test data and fixtures
+## ⚡ Quick Start
 
-### 📖 Practical Examples
-- **[Examples README](Example-README)** - Complete collection of examples
-- **[Examples Index](Example-Index)** - Quick access to all examples
-  - [Complete E-commerce Workflow](Example-Complete-Ecommerce-Workflow)
-  - [User Registration](Example-User-Registration)
-  - [E-commerce Order Processing](Example-Ecommerce-Order-Processing)
-  - [Groups and Nested Flows](Example-Groups-And-Nested-Flows)
-  - [Validation Examples](Example-Validation-Examples)
-  - [Validation Command Example](Example-Validation-Command)
+### 1. Install the Package
+```bash
+composer require grazulex/laravel-flowpipe
+```
 
-## 🔧 Technical Resources
+### 2. Create Your First YAML Flow
+```yaml
+# flows/user-registration.yaml
+flow: user-registration
+description: Complete user registration process
 
-### YAML Example Files
-- [User Registration Flow](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/user-registration.yaml)
-- [Order Processing](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/order-processing.yaml)
-- [Content Moderation](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/content-moderation.yaml)
-- [Newsletter Campaign](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/flows/newsletter-campaign.yaml)
+send:
+  name: "John Doe"
+  email: "john@example.com"
+  password: "SecurePassword123!"
 
-### PHP Example Classes
-- Registration Steps: [GitHub Repository](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/steps/user-registration)
-- Business Conditions: [GitHub Repository](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/conditions/user-registration)
-- Step Groups: [GitHub Repository](https://github.com/Grazulex/laravel-flowpipe/tree/main/examples/groups)
+steps:
+  - type: action
+    class: App\Flowpipe\Steps\ValidateInputStep
+    
+  - type: action
+    class: App\Flowpipe\Steps\CreateUserStep
+    
+  - type: action
+    class: App\Flowpipe\Steps\SendWelcomeEmailStep
+```
 
-## 🎯 Popular Use Cases
+### 3. Execute Your Flow
+```php
+use Grazulex\LaravelFlowpipe\Flowpipe;
 
-| Use Case | Description | Link |
-|----------|-------------|------|
-| **E-commerce** | Complete order processing workflow | [View example](Example-Complete-Ecommerce-Workflow) |
-| **Registration** | User registration flow with validation | [View example](Example-User-Registration) |
-| **Validation** | Complex data validation | [View example](Example-Validation-Examples) |
-| **Notifications** | Multi-channel notification system | [View YAML](https://github.com/Grazulex/laravel-flowpipe/blob/main/examples/groups/notifications.yaml) |
+$result = Flowpipe::fromYaml('user-registration')->execute();
+```
 
-## 📞 Support & Contribution
+## 📚 Documentation
 
-- **Complete Documentation**: [README](README)
-- **Issues & Bugs**: Report issues on GitHub
-- **Contributions**: PRs are welcome!
+### Getting Started
+- **[Installation & Setup](Installation-Setup)** - Get up and running in minutes
+- **[Your First Flow](Your-First-Flow)** - Create and execute your first YAML workflow
+- **[Understanding YAML Flows](Understanding-YAML-Flows)** - Master the YAML syntax
+
+### Core Concepts
+- **[YAML Flow Structure](YAML-Flow-Structure)** - Complete YAML reference
+- **[PHP Steps](PHP-Steps)** - Creating and using PHP step classes
+- **[Step Groups](Step-Groups)** - Organize and reuse workflow components
+- **[Conditions & Branching](Conditions-Branching)** - Dynamic workflow execution
+
+### Advanced Features
+- **[Error Handling](Error-Handling)** - Retry, fallback, and compensation strategies
+- **[Queue Integration](Queue-Integration)** - Asynchronous workflow processing
+
+### Tools & Configuration
+- **[Artisan Commands](Artisan-Commands)** - Powerful CLI tools for workflow management
+- **[Configuration](Configuration)** - Complete configuration reference
+
+### Examples
+- **[User Registration Flow](Example-User-Registration)** - Complete real-world example
+
+## 🎯 Example: Simple User Registration
+
+Here's what a complete user registration workflow looks like:
+
+```yaml
+# flows/user-registration.yaml
+flow: user-registration
+description: Complete user registration with validation and email verification
+
+send:
+  name: "John Doe"
+  email: "john@example.com"
+  password: "SecurePassword123!"
+  terms_accepted: true
+
+steps:
+  - type: group
+    name: user-validation
+    
+  - type: action
+    class: App\Flowpipe\Steps\CreateUserStep
+    
+  - type: action
+    class: App\Flowpipe\Steps\SendVerificationEmailStep
+    
+  - type: action
+    class: App\Flowpipe\Steps\SendWelcomeEmailStep
+```
+
+Execute it with:
+```php
+$result = Flowpipe::fromYaml('user-registration')
+    ->send(['name' => 'Jane', 'email' => 'jane@example.com'])
+    ->execute();
+```
+
+## 🔗 Quick Links
+
+- **[GitHub Repository](https://github.com/Grazulex/laravel-flowpipe)**
+- **[Installation Guide](Installation-Setup)**
+- **[First Flow Tutorial](Your-First-Flow)**
 
 ---
 
-> 💡 **Tip**: Start with [usage examples](usage-examples) for a quick start, then explore the [advanced documentation](advanced-features) to deepen your knowledge.
+*Laravel Flowpipe is built for developers who want to create maintainable, scalable workflows without sacrificing code quality or Laravel conventions.*
